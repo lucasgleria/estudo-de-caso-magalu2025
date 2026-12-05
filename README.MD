@@ -275,4 +275,6 @@ MIT License - Veja [LICENSE](LICENSE) para detalhes.
 -   [Apache Airflow Documentation](https://airflow.apache.org/docs/apache-airflow/stable/index.html) - Documentação oficial
 -   [MLflow Documentation](https://mlflow.org/docs/latest/index.html) - Documentação oficial
 
+---
 
+Se este projeto te ajuda, você pode apoiar com um café: [buymeacoffee.com/lucasleria](https://buymeacoffee.com/lucasleria)
